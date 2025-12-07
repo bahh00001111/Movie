@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movei</title>
+    <link rel="icon" href="data:image/jpeg;base64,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">
+    <link rel="stylesheet" href="/style/index.css">
+    <link rel="stylesheet" href="/style/Animation.css">
+    <link rel="stylesheet" href="/style/scrool.css">
+    <link rel="stylesheet" href="/style/footer.css">
+</head>
+<body>
+    <header>
+        <a href=""><svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40"><g fill="none"><g stroke="#00034a" stroke-miterlimit="10" clip-path="url(#SVGw9scfcdR)" stroke-width="1"><path fill="#00034a" d="M11.235 4.08c3.364-.41 9.166-.878 10.228.546c.354.247.933.845 1.194 1.196c.975.677 1.578 4.846 1.998 8.305c.42 3.46.851 7.647.076 8.536c-.678 1.673-6.432 2.58-9.797 3.001s-9.168.918-10.228-.535c-.35-.239-.942-.847-1.195-1.195c-.965-.66-1.577-4.836-1.998-8.306c-.42-3.47-.85-7.647-.077-8.546c.68-1.672 6.434-2.59 9.799-3.001Z"/><path fill="#9bff00" d="M21.463 4.626C20.4 3.2 14.599 3.67 11.235 4.08c-3.365.411-9.12 1.33-9.799 3.001c-.774.899-.343 5.076.077 8.546s1.033 7.647 1.998 8.306c1.061 1.453 6.864.957 10.228.535c3.365-.42 9.119-1.328 9.797-3c.774-.89.345-5.076-.076-8.537c-.42-3.46-1.023-7.628-1.997-8.306Z"/><path fill="#fff" d="M19.446 11.804c-.718-.726-4.847-.209-7.246.087s-6.529.783-7.055 1.663c-.573.478-.372 2.619-.162 4.397c.21 1.777.545 3.9 1.215 4.225c.726.717 4.845.201 7.254-.096c2.41-.296 6.529-.717 7.055-1.672c.573-.478.373-2.62.152-4.397c-.219-1.778-.545-3.854-1.213-4.207Z"/><path stroke-linecap="round" d="M20.545 8.65s-2.868.22-8.603.956c-5.735.737-8.603 1.196-8.603 1.196m14.988 5.658s-1.844.105-5.506.554s-5.468.793-5.468.793m2.142-3.164l.335 2.744m5.984-.736l-.335-2.743m-4.149 3.288l.334 2.744M4.86 10.438l1.184-3.327M8.777 9.96l1.176-3.326m2.744 2.839l1.176-3.327m2.743 2.848l1.176-3.326"/><path fill="#00034a" d="M28.539 11.21c-1.295-.2-2.425.161-2.526.808c-.169 1.094 1.884 1.896 2.64 2.012c1.292.202 2.423-.159 2.523-.807c.17-1.093-1.883-1.895-2.638-2.013Zm-.423-5.071c-1.295.19-2.267.87-2.171 1.518c.176 1.19 2.105 1.435 2.997 1.304c1.295-.192 2.267-.872 2.171-1.52c-.176-1.19-2.105-1.435-2.997-1.303ZM25.78 1.577c-1.082.737-1.659 1.774-1.29 2.316c.722 1.058 2.08.819 3.104.119c1.081-.738 1.658-1.776 1.29-2.316c-.723-1.058-2.08-.82-3.105-.12Z"/><path fill="#9bff00" d="M30.699 12.745c.1-.646-.867-1.333-2.16-1.534c-1.295-.2-2.425.16-2.526.807s.867 1.335 2.16 1.535c1.295.202 2.425-.16 2.526-.807Zm-2.235-4.263c1.295-.191 2.267-.872 2.171-1.52c-.096-.647-1.224-1.016-2.518-.825c-1.295.193-2.268.872-2.172 1.52s1.223 1.016 2.519.825Zm-1.347-4.948c1.08-.738 1.658-1.775 1.288-2.316s-1.545-.38-2.626.359c-1.08.737-1.658 1.774-1.29 2.316c.37.54 1.545.38 2.627-.36Z"/><path fill="#00034a" d="M30.444 23.511c.8-.7 1.672-1.312 2.603-1.824c1.468-.757 3.598 1.733 4.56 2.87c.746.878 1.903 2.485 1.128 3.536c-.405.792-3.731 3.601-9.326 8.328l-.233.197c-5.185 4.45-10.6012.438-14.586-2.236c-3.709-4.35-3.767-9.29 1.07-13.382c4.757-4.023 9.541-3.277 13.198.859q.715.625 1.38 1.407q.104.12.206.245Z"/><path fill="#fff" d="M33.047 21.688a14.7 14.7 0 0 0-2.81 2.007a13 13 0 0 0-1.195-1.624c-3.68-4.32-8.545-5.162-13.382-1.071s-4.779 9.033-1.07 13.382s8.612 5.142 13.392 1.042c5.734-4.846 9.147-7.723 9.558-8.526c.775-1.051-.382-2.658-1.127-3.537c-.747-.88-2.2-2.274-3.366-1.673Z"/><path fill="#9bff00" d="M21.835 30.588c1.825 0 2.966-1.975 2.053-3.556a2.37 2.37 0 0 0-2.053-1.185c-1.825 0-2.965 1.975-2.053 3.556a2.37 2.37 0 0 0 2.053 1.185Zm-5.907-1.663a1.186 1.186 0 1 0 0-2.372a1.186 1.186 0 0 0 0 2.372Zm11.804.945a1.186 1.186 0 1 0 0-2.37a1.186 1.186 0 1 0 0 2.371Zm-6.375 5.43a1.186 1.186 0 1 0 0-2.371a1.186 1.186 0 0 0 0 2.371Zm.947-11.805a1.186 1.186 0 1 0 .068-2.37a1.186 1.186 0 0 0-.068 2.37Z"/><path stroke-linecap="round" d="M30.238 23.696a8.9 8.9 0 0 1 .955 2.8m1.014-1.931l1.204-1.022m1.356 4.034l1.206-1.033m-3.165-2.485l2.562 3.001"/></g><defs><clipPath id="SVGw9scfcdR"><path fill="#fff" d="M0 0h40v40H0z"/></clipPath></defs></g></svg></a>
+        <nav>
+            <li><a href="">Search</a>
+            <li><a href="">Home</a></li>
+            <li><a href="">Menu</a>
+            
+                <ul class="dropdown">
+                    <li><a href="">Funny</a></li>
+                    <li><a href="">Romatic</a></li>
+                    <li><a href="">KDrama</a></li>
+                    <li><a href="">Hulyfod</a></li>
+                </ul>
+            </li>
+            <li><a href="">About</a></li>
+            <li><a href=""><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24"><path fill="#000" d="M12 19.2c-2.5 0-4.71-1.28-6-3.2c.03-2 4-3.1 6-3.1s5.97 1.1 6 3.1a7.23 7.23 0 0 1-6 3.2M12 5a3 3 0 0 1 3 3a3 3 0 0 1-3 3a3 3 0 0 1-3-3a3 3 0 0 1 3-3m0-3A10 10 0 0 0 2 12a10 10 0 0 0 10 10a10 10 0 0 0 10-10c0-5.53-4.5-10-10-10"/></svg></a></li>
+        </nav>
+    </header>
+
+        <section>
+            <div class="image">
+                <img src="https://riotheatre.ca/wp-content/uploads/2015/06/rumble-banner-1.jpg" alt="">
+            </div>
+            <div class="image">
+                <img src="https://i.ytimg.com/vi/UQgjo4RLd7I/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLBIasNg5rmVLwRMiroKq5PVEqdQuQ" alt="">
+            </div>
+            <div class="image">
+                <img src="https://i0.wp.com/action-flix.com/wp-content/uploads/2020/01/mv5bztdmoti5ndctnzzins00ymrilweynzktntzkywjkmji0odbhxkeyxkfqcgdeqxvyndm1nzc0mti40._v1_-e1579270023147.jpg?fit=637%2C418&ssl=1" alt="">
+            </div>
+
+        </section>
+
+        <!-- scroll -->
+         <div class="container">
+            <h1>The Dark Knight*</h1>
+            <div class="scroll-movie">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlvYITK43NUnHk6T0YZIZZ61J_ch44WEYcIAlNGq9qT2A8zYTk0Kw6iVuWJbJkB65zsIA&usqp=CAU" alt="">
+                    <button class="click">View the story</button>
+                    <div class="ep">
+                        <p>EP 01</p>
+                    </div>  
+                </div>
+
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlvYITK43NUnHk6T0YZIZZ61J_ch44WEYcIAlNGq9qT2A8zYTk0Kw6iVuWJbJkB65zsIA&usqp=CAU" alt="">
+                    <button class="click">View the story</button>
+                    <div class="ep">
+                        <p>EP 02</p>
+                    </div>  
+                </div>
+
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlvYITK43NUnHk6T0YZIZZ61J_ch44WEYcIAlNGq9qT2A8zYTk0Kw6iVuWJbJkB65zsIA&usqp=CAU" alt="">
+                    <button class="click">View the story</button>
+                    <div class="ep">
+                        <p>EP 03</p>
+                    </div>  
+                </div>
+
+                 <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlvYITK43NUnHk6T0YZIZZ61J_ch44WEYcIAlNGq9qT2A8zYTk0Kw6iVuWJbJkB65zsIA&usqp=CAU" alt="">
+                    <button class="click">View the story</button>
+                    <div class="ep">
+                        <p>EP 04</p>
+                    </div>  
+                </div>
+
+                 <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlvYITK43NUnHk6T0YZIZZ61J_ch44WEYcIAlNGq9qT2A8zYTk0Kw6iVuWJbJkB65zsIA&usqp=CAU" alt="">
+                    <button class="click">View the story</button>
+                    <div class="ep">
+                        <p>EP 05</p>
+                    </div>  
+                </div>
+
+                 <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlvYITK43NUnHk6T0YZIZZ61J_ch44WEYcIAlNGq9qT2A8zYTk0Kw6iVuWJbJkB65zsIA&usqp=CAU" alt="">
+                    <button class="click">View the story</button>
+                    <div class="ep">
+                        <p>EP 06</p>
+                    </div>  
+                </div>
+
+                 <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlvYITK43NUnHk6T0YZIZZ61J_ch44WEYcIAlNGq9qT2A8zYTk0Kw6iVuWJbJkB65zsIA&usqp=CAU" alt="">
+                    <button class="click">View the story</button>
+                    <div class="ep">
+                        <p>EP 07</p>
+                    </div>  
+                </div>
+
+                 <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlvYITK43NUnHk6T0YZIZZ61J_ch44WEYcIAlNGq9qT2A8zYTk0Kw6iVuWJbJkB65zsIA&usqp=CAU" alt="">
+                    <button class="click">View the story</button>
+                    <div class="ep">
+                        <p>EP 08</p>
+                    </div>  
+                </div>
+
+                 <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlvYITK43NUnHk6T0YZIZZ61J_ch44WEYcIAlNGq9qT2A8zYTk0Kw6iVuWJbJkB65zsIA&usqp=CAU" alt="">
+                    <button class="click">View the story</button>
+                    <div class="ep">
+                        <p>EP 09</p>
+                    </div>  
+                </div>
+            </div>
+            
+         </div>
+           <div style="margin-top: 60px;" class="container">
+            <!-- <h1>The Dark Knight*</h1> -->
+            <div class="scroll-movie">
+                <div class="card">
+                    <img src="https://m.media-amazon.com/images/I/71v+i6v2kTL._SL1500_.jpg" alt="">
+                    <button class="click">View the story</button>
+                    <div class="ep">
+                        <p>EP 01</p>
+                    </div>  
+                </div>
+
+                <div class="card">
+                    <img src="https://m.media-amazon.com/images/I/71v+i6v2kTL._SL1500_.jpg" alt="">
+                    <button class="click">View the story</button>
+                    <div class="ep">
+                        <p>EP 02</p>
+                    </div>  
+                </div>
+
+                <div class="card">
+                    <img src="https://m.media-amazon.com/images/I/71v+i6v2kTL._SL1500_.jpg" alt="">
+                    <button class="click">View the story</button>
+                    <div class="ep">
+                        <p>EP 03</p>
+                    </div>  
+                </div>
+
+                 <div class="card">
+                    <img src="https://m.media-amazon.com/images/I/71v+i6v2kTL._SL1500_.jpg" alt="">
+                    <button class="click">View the story</button>
+                    <div class="ep">
+                        <p>EP 04</p>
+                    </div>  
+                </div>
+
+                 <div class="card">
+                    <img src="https://m.media-amazon.com/images/I/71v+i6v2kTL._SL1500_.jpg" alt="">
+                    <button class="click">View the story</button>
+                    <div class="ep">
+                        <p>EP 05</p>
+                    </div>  
+                </div>
+
+                 <div class="card">
+                    <img src="https://m.media-amazon.com/images/I/71v+i6v2kTL._SL1500_.jpg" alt="">
+                    <button class="click">View the story</button>
+                    <div class="ep">
+                        <p>EP 06</p>
+                    </div>  
+                </div>
+
+                 <div class="card">
+                    <img src="https://m.media-amazon.com/images/I/71v+i6v2kTL._SL1500_.jpg" alt="">
+                    <button class="click">View the story</button>
+                    <div class="ep">
+                        <p>EP 07</p>
+                    </div>  
+                </div>
+
+                 <div class="card">
+                    <img src="https://m.media-amazon.com/images/I/71v+i6v2kTL._SL1500_.jpg" alt="">
+                    <button class="click">View the story</button>
+                    <div class="ep">
+                        <p>EP 08</p>
+                    </div>  
+                </div>
+
+                 <div class="card">
+                    <img src="https://m.media-amazon.com/images/I/71v+i6v2kTL._SL1500_.jpg" alt="">
+                    <button class="click">View the story</button>
+                    <div class="ep">
+                        <p>EP 09</p>
+                    </div>  
+                </div>
+            </div>
+            
+         </div>
+
+           <div class="container">
+            <div class="scroll-movie">
+                <div class="card">
+                    <img src="https://static0.srcdn.com/wordpress/wp-content/uploads/2024/12/01653896_poster_w780.jpg" alt="">
+                    <button class="click">View the story</button>
+                    <div class="ep">
+                        <p>EP 01</p>
+                    </div>  
+                </div>
+
+                <div class="card">
+                    <img src="https://static0.srcdn.com/wordpress/wp-content/uploads/2024/12/01653896_poster_w780.jpg" alt="">
+                    <button class="click">View the story</button>
+                    <div class="ep">
+                        <p>EP 02</p>
+                    </div>  
+                </div>
+
+                <div class="card">
+                    <img src="https://static0.srcdn.com/wordpress/wp-content/uploads/2024/12/01653896_poster_w780.jpg" alt="">
+                    <button class="click">View the story</button>
+                    <div class="ep">
+                        <p>EP 03</p>
+                    </div>  
+                </div>
+
+                <div class="card">
+                    <img src="https://static0.srcdn.com/wordpress/wp-content/uploads/2024/12/01653896_poster_w780.jpg" alt="">
+                    <button class="click">View the story</button>
+                    <div class="ep">
+                        <p>EP 04</p>
+                    </div>  
+                </div>
+
+                <div class="card">
+                    <img src="https://static0.srcdn.com/wordpress/wp-content/uploads/2024/12/01653896_poster_w780.jpg" alt="">
+                    <button class="click">View the story</button>
+                    <div class="ep">
+                        <p>EP 05</p>
+                    </div>  
+                </div>
+
+                <div class="card">
+                    <img src="https://static0.srcdn.com/wordpress/wp-content/uploads/2024/12/01653896_poster_w780.jpg" alt="">
+                    <button class="click">View the story</button>
+                    <div class="ep">
+                        <p>EP 06</p>
+                    </div>  
+                </div>
+
+                <div class="card">
+                    <img src="https://static0.srcdn.com/wordpress/wp-content/uploads/2024/12/01653896_poster_w780.jpg" alt="">
+                    <button class="click">View the story</button>
+                    <div class="ep">
+                        <p>EP 07</p>
+                    </div>  
+                </div>
+
+                <div class="card">
+                    <img src="https://static0.srcdn.com/wordpress/wp-content/uploads/2024/12/01653896_poster_w780.jpg" alt="">
+                    <button class="click">View the story</button>
+                    <div class="ep">
+                        <p>EP 08</p>
+                    </div>  
+                </div>
+
+                <div class="card">
+                    <img src="https://static0.srcdn.com/wordpress/wp-content/uploads/2024/12/01653896_poster_w780.jpg" alt="">
+                    <button class="click">View the story</button>
+                    <div class="ep">
+                        <p>EP 09</p>
+                    </div>  
+                </div>
+
+            
+         </div>
+
+      <footer class="movie-footer">
+    <div class="footer-grid">
+
+        <div class="footer-box">
+            <h2 class="footer-logo">🎬 CineVerse</h2>
+            <p>Watch unlimited movies, trailers, and exclusive content.</p>
+            <div class="social-icons">
+                <a href="#">🔵</a>
+                <a href="#">🟣</a>
+                <a href="#">🔴</a>
+            </div>
+        </div>
+
+        <div class="footer-box">
+            <h3>Movies</h3>
+            <a href="#">Action</a>
+            <a href="#">Adventure</a>
+            <a href="#">Horror</a>
+            <a href="#">Comedy</a>
+            <a href="#">Sci-Fi</a>
+        </div>
+
+        <div class="footer-box">
+            <h3>Company</h3>
+            <a href="#">About Us</a>
+            <a href="#">Careers</a>
+            <a href="#">Press</a>
+            <a href="#">Support</a>
+            <a href="#">Interested</a>
+        </div>
+
+        <div class="footer-box">
+            <h3>Help</h3>
+            <a href="#">FAQ</a>
+            <a href="#">Account</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Public website</a>
+        </div>
+
+    </div>
+    
+    <p class="copyright">
+        © 2025 CineVerse. All Rights Reserved.
+    </p>
+</footer>
+
+
+</body>
+</html>
